@@ -1117,9 +1117,14 @@ button {
   border-top: 2px solid var(--brass-500);
 }
 
+.site-footer .container {
+  max-width: 100%;
+  padding: 0 40px;
+}
+
 .footer-grid {
   display: grid;
-  grid-template-columns: 0.95fr 1.8fr 1.15fr;
+  grid-template-columns: 1.05fr 1.95fr 1.25fr;
   gap: 40px;
   padding-bottom: 36px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.1);
@@ -1128,7 +1133,7 @@ button {
 .footer-navigation-groups {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px;
+  gap: 28px;
 }
 
 .footer-tagline {
@@ -1156,6 +1161,7 @@ button {
   font-size: 0.85rem;
   color: #d6dfec;
   transition: color 140ms ease-out;
+  white-space: nowrap;
 }
 
 .footer-nav a:hover {
@@ -1315,8 +1321,13 @@ button {
 
 @media (max-width: 720px) {
   .container,
-  .site-header .container {
+  .site-header .container,
+  .site-footer .container {
     padding: 0 16px;
+  }
+
+  .footer-nav a {
+    white-space: normal;
   }
 
   .header-inner {
