@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap');
-
 @font-face {
   font-family: 'TM Kanoon Ampersand';
   src: local('Arial'), local('Helvetica Neue'), local('Liberation Sans');
@@ -31,9 +29,9 @@
   --border-hairline: #dfd9cc;
   --border-strong: #c8bfae;
 
-  --font-serif: 'TM Kanoon Ampersand', 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
-  --font-logo: 'TM Kanoon Ampersand', 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
-  --font-sans: 'TM Kanoon Ampersand', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-serif: 'TM Kanoon Ampersand', 'Libre Baskerville', Georgia, serif;
+  --font-logo: 'TM Kanoon Ampersand', 'Libre Baskerville', Georgia, serif;
+  --font-sans: 'TM Kanoon Ampersand', 'Source Sans 3', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 
   --radius: 2px;
   --container-max: 1140px;
