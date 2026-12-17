@@ -3,6 +3,7 @@ import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import SeoManager from './components/SeoManager';
+import WhatsAppWidget from './components/WhatsAppWidget';
 import HomePage from './pages/HomePage';
 
 const ServicesPage = lazy(() => import('./pages/ServicesPage'));
@@ -83,6 +84,7 @@ function AppShell() {
       </main>
 
       <Footer />
+      <WhatsAppWidget />
     </div>
   );
 }
