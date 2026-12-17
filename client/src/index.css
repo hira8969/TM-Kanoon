@@ -1319,9 +1319,12 @@ button {
 
 @media (max-width: 720px) {
   .container,
-  .site-header .container,
   .site-footer .container {
     padding: 0 16px;
+  }
+
+  .site-header .container {
+    padding: 0 12px;
   }
 
   .footer-nav a {
@@ -1329,13 +1332,29 @@ button {
   }
 
   .header-inner {
-    height: 68px;
-    gap: 10px;
+    height: 64px;
+    gap: 12px;
   }
 
-  .brand-logo {
-    transform: scale(0.86);
-    transform-origin: left center;
+  .header-inner > a {
+    min-width: 0;
+    flex: 1;
+    display: flex;
+    align-items: center;
+  }
+
+  .site-header .brand-logo {
+    width: 235px !important;
+    height: 38px !important;
+    object-fit: contain !important;
+    object-position: left center !important;
+    transform: none;
+  }
+
+  .site-footer .brand-logo {
+    width: 240px;
+    height: auto;
+    transform: none;
   }
 
   .practice-strip-grid {
