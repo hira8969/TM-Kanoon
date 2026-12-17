@@ -1332,8 +1332,8 @@ button {
   }
 
   .header-inner {
-    height: 64px;
-    gap: 12px;
+    height: 70px;
+    gap: 10px;
   }
 
   .header-inner > a {
@@ -1344,15 +1344,15 @@ button {
   }
 
   .site-header .brand-logo {
-    width: 235px !important;
-    height: 38px !important;
+    width: min(285px, 100%) !important;
+    height: 46px !important;
     object-fit: contain !important;
     object-position: left center !important;
     transform: none;
   }
 
   .site-footer .brand-logo {
-    width: 240px;
+    width: 280px;
     height: auto;
     transform: none;
   }
