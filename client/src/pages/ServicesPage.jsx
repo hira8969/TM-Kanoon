@@ -50,20 +50,18 @@ export default function ServicesPage() {
   return (
     <div>
       {/* Editorial Ivory Masthead */}
-      <section className="page-mast">
-        <div className="container">
-          <div className="page-mast-grid">
-            <div>
-              <div className="page-mast-kicker">Practice Areas</div>
-              <h1 className="page-mast-title">
-                Comprehensive Trademark Services
-              </h1>
-            </div>
-            <p className="page-mast-lead">
-              We provide structured end-to-end trademark services—from initial clearance and
-              Form TM-A filing to hearings, renewals, assignments, and brand enforcement.
-            </p>
+      <section className="page-mast" style={{ padding: '44px 0 40px' }}>
+        <div className="container" style={{ maxWidth: 760, textAlign: 'center' }}>
+          <div className="page-mast-kicker" style={{ marginBottom: 8 }}>
+            Practice Areas
           </div>
+          <h1 className="page-mast-title" style={{ marginBottom: 14 }}>
+            Comprehensive Trademark Services
+          </h1>
+          <p className="page-mast-lead" style={{ margin: '0 auto', maxWidth: 620 }}>
+            We provide structured end-to-end trademark services—from initial clearance and
+            Form TM-A filing to hearings, renewals, assignments, and brand enforcement.
+          </p>
         </div>
       </section>
 
