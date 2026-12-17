@@ -6,14 +6,17 @@ import BrandLogo from './BrandLogo';
 const QUICK_LINKS = [
   { to: '/', label: 'Home' },
   { to: '/services', label: 'Services' },
+  { to: '/about', label: 'About Us' },
+  { to: '/process', label: 'Process' },
+  { to: '/contact', label: 'Contact' },
+];
+
+const RESOURCE_LINKS = [
   { to: '/trademark-registration', label: 'Trademark Registration' },
   { to: '/trademark-classes', label: '45 Trademark Classes' },
   { to: '/tools', label: 'Fee & Class Tools' },
   { to: '/blog', label: 'Guides & Blog' },
-  { to: '/about', label: 'About Us' },
-  { to: '/process', label: 'Process' },
   { to: '/faq', label: 'FAQs' },
-  { to: '/contact', label: 'Contact' },
 ];
 
 const LEGAL_LINKS = [
@@ -45,6 +48,17 @@ export default function Footer() {
                 <h4>Quick Links</h4>
                 <nav className="footer-nav" aria-label="Footer Navigation">
                   {QUICK_LINKS.map((item) => (
+                    <Link key={item.to} to={item.to}>
+                      {item.label}
+                    </Link>
+                  ))}
+                </nav>
+              </div>
+
+              <div className="footer-col">
+                <h4>Resources</h4>
+                <nav className="footer-nav" aria-label="Trademark Resources">
+                  {RESOURCE_LINKS.map((item) => (
                     <Link key={item.to} to={item.to}>
                       {item.label}
                     </Link>
