@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Calculator, Calendar, ExternalLink, Search, ArrowRight } from 'lucide-react';
+import { Calculator, Calendar, ExternalLink, Search } from 'lucide-react';
 import { TRADEMARK_CLASSES } from '../data/trademarkClasses';
 import { trackEvent } from '../utils/analytics';
 
@@ -126,7 +126,7 @@ export default function ToolsPage() {
                 <h2 style={{ fontSize: '1.25rem', margin: 0 }}>Quick Trademark Class Finder</h2>
               </div>
               <Link to="/trademark-classes" style={{ fontSize: '0.88rem', fontWeight: 600, color: 'var(--navy-900)' }}>
-                Browse all 45 classes →
+                Browse all 45 classes
               </Link>
             </div>
             <input
@@ -203,7 +203,7 @@ export default function ToolsPage() {
                   <span>IP India Public Search Portal</span> <ExternalLink size={15} />
                 </a>
                 <Link to="/trademark-search" className="btn btn-primary" style={{ justifyContent: 'space-between' }}>
-                  <span>Request Attorney Clearance Report</span> <ArrowRight size={15} />
+                  <span>Request Attorney Clearance Report</span>
                 </Link>
               </div>
             </div>

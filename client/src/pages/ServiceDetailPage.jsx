@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { ArrowRight, CheckCircle2, Clock, FileText, Phone, Scale } from 'lucide-react';
+import { CheckCircle2, Clock, FileText, Phone, Scale } from 'lucide-react';
 import { DEFAULT_SERVICES } from '../data/catalog';
 import { FAQS } from '../data/faqs';
 import { trackEvent } from '../utils/analytics';
@@ -142,7 +142,7 @@ export default function ServiceDetailPage({ routeSlug }) {
                     className="btn btn-primary"
                     onClick={() => trackEvent('consultation_cta_click', { service: rawSlug })}
                   >
-                    Request Consultation <ArrowRight size={15} />
+                    Request Consultation
                   </Link>
                   <a
                     href="tel:+918339888868"
@@ -185,7 +185,7 @@ export default function ServiceDetailPage({ routeSlug }) {
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 18, flexWrap: 'wrap', gap: 12 }}>
               <h2 style={{ fontSize: '1.35rem', margin: 0 }}>Frequently Asked Questions</h2>
               <Link to="/faq" style={{ fontSize: '0.9rem', fontWeight: 500, color: 'var(--navy-900)' }}>
-                View all FAQs →
+                View all FAQs
               </Link>
             </div>
             <div style={{ display: 'grid', gap: 14 }}>

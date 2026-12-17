@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Search, ArrowRight } from 'lucide-react';
+import { Search } from 'lucide-react';
 import { TRADEMARK_CLASSES } from '../data/trademarkClasses';
 
 export default function TrademarkClassesPage() {
@@ -121,7 +121,7 @@ export default function TrademarkClassesPage() {
                   </p>
                 </div>
                 <span style={{ display: 'inline-flex', alignItems: 'center', gap: 6, fontSize: '0.85rem', fontWeight: 600, color: 'var(--navy-900)' }}>
-                  View Class {cls.number} Details <ArrowRight size={14} />
+                  View Class {cls.number} Details
                 </span>
               </Link>
             ))}

@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Calendar, Clock } from 'lucide-react';
+import { Calendar, Clock } from 'lucide-react';
 import { BLOG_POSTS } from '../data/blogs';
 
 export default function BlogPage() {
@@ -102,7 +102,7 @@ export default function BlogPage() {
                     to={`/blog/${post.slug}`}
                     style={{ display: 'inline-flex', alignItems: 'center', gap: 6, fontSize: '0.88rem', fontWeight: 600, color: 'var(--navy-900)' }}
                   >
-                    Read Guide <ArrowRight size={14} />
+                    Read Guide
                   </Link>
                 </div>
               </article>

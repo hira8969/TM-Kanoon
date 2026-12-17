@@ -1,6 +1,5 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight } from 'lucide-react';
 
 const PRACTICE_INDEX = [
   { num: '01', label: 'Trademark Registration', to: '/services' },
@@ -58,10 +57,10 @@ export default function HomePage() {
 
               <div className="home-hero-actions">
                 <Link to="/services" className="btn-editorial btn-editorial--brass">
-                  Explore Practice Areas <ArrowRight size={15} />
+                  Explore Practice Areas
                 </Link>
                 <Link to="/process" className="home-hero-link">
-                  View Filing Procedure <ArrowRight size={14} />
+                  View Filing Procedure
                 </Link>
               </div>
             </div>

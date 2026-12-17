@@ -1,6 +1,5 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight } from 'lucide-react';
 
 const EXPERTISE_AREAS = [
   'Trademark Registration',
@@ -47,7 +46,7 @@ export default function AboutPage() {
               the first search to long-term brand protection.
             </p>
             <Link to="/services" className="btn-editorial btn-editorial--brass">
-              Explore our services <ArrowRight size={15} />
+              Explore our services
             </Link>
           </div>
         </div>
@@ -94,7 +93,7 @@ export default function AboutPage() {
               ))}
             </div>
             <Link to="/services" className="link-chamber">
-              View all services <ArrowRight size={14} />
+              View all services
             </Link>
           </div>
 
@@ -106,7 +105,7 @@ export default function AboutPage() {
               Odisha – 751001
             </p>
             <Link to="/contact" className="about-office-link">
-              Get in touch <ArrowRight size={15} />
+              Get in touch
             </Link>
           </aside>
         </div>

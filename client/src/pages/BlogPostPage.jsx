@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { ArrowLeft, ArrowRight, Calendar, Clock, ShieldCheck } from 'lucide-react';
+import { Calendar, Clock, ShieldCheck } from 'lucide-react';
 import { BLOG_POSTS, getBlogBySlug } from '../data/blogs';
 import NotFoundPage from './NotFoundPage';
 
@@ -93,7 +93,7 @@ export default function BlogPostPage() {
             </div>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12 }}>
               <Link to={post.relatedService.to} className="btn btn-primary">
-                {post.relatedService.label} <ArrowRight size={15} />
+                {post.relatedService.label}
               </Link>
               <Link to="/contact" className="btn btn-secondary">
                 Contact Us
@@ -124,7 +124,7 @@ export default function BlogPostPage() {
 
           <div style={{ marginTop: 32 }}>
             <Link to="/blog" style={{ display: 'inline-flex', alignItems: 'center', gap: 8, color: 'var(--navy-900)', fontWeight: 500 }}>
-              <ArrowLeft size={16} /> Back to All Guides
+              Back to All Guides
             </Link>
           </div>
         </div>

@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { ArrowLeft, ArrowRight, CheckCircle2, AlertCircle, Phone } from 'lucide-react';
+import { CheckCircle2, AlertCircle, Phone } from 'lucide-react';
 import { getClassByNumber } from '../data/trademarkClasses';
 import NotFoundPage from './NotFoundPage';
 
@@ -102,7 +102,7 @@ export default function TrademarkClassDetailPage() {
             </div>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12 }}>
               <Link to="/trademark-search" className="btn btn-primary">
-                Check Availability <ArrowRight size={15} />
+                Check Availability
               </Link>
               <a href="tel:+918339888868" className="btn btn-secondary">
                 <Phone size={15} /> +91 83398 88868
@@ -112,7 +112,7 @@ export default function TrademarkClassDetailPage() {
 
           <div style={{ marginTop: 32 }}>
             <Link to="/trademark-classes" style={{ display: 'inline-flex', alignItems: 'center', gap: 8, color: 'var(--navy-900)', fontWeight: 500 }}>
-              <ArrowLeft size={16} /> Back to All 45 Trademark Classes
+              Back to All 45 Trademark Classes
             </Link>
           </div>
         </div>

@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowLeft, Home, Search } from 'lucide-react';
+import { Home, Search } from 'lucide-react';
 
 export default function NotFoundPage() {
   return (
@@ -20,7 +20,7 @@ export default function NotFoundPage() {
             <Home size={16} /> Go to Homepage
           </Link>
           <Link to="/services" className="btn btn-secondary">
-            <ArrowLeft size={16} /> View Trademark Services
+            View Trademark Services
           </Link>
           <Link to="/trademark-classes" className="btn btn-secondary">
             <Search size={16} /> Browse 45 Classes

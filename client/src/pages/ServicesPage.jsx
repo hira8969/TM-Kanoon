@@ -1,7 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
-  ArrowRight,
   Award,
   Search,
   Scale,
@@ -91,7 +90,7 @@ export default function ServicesPage() {
                       to={`/${service.slug === 'objection-hearing' ? 'trademark-objection' : service.slug === 'assignment-licensing' ? 'trademark-assignment' : service.slug}`}
                       className="link-chamber"
                     >
-                      Explore Service <ArrowRight size={14} />
+                      Explore Service
                     </Link>
                     <button
                       type="button"
@@ -257,7 +256,7 @@ export default function ServicesPage() {
                 className="btn-editorial btn-editorial--ghost"
                 onClick={() => setActiveService(null)}
               >
-                Chambers Address <ArrowRight size={15} />
+                Chambers Address
               </Link>
             </div>
           </div>
