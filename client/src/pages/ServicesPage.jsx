@@ -86,13 +86,20 @@ export default function ServicesPage() {
                     <p>{service.shortDescription}</p>
                   </div>
 
-                  <div>
+                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: 14, alignItems: 'center' }}>
+                    <Link
+                      to={`/${service.slug === 'objection-hearing' ? 'trademark-objection' : service.slug === 'assignment-licensing' ? 'trademark-assignment' : service.slug}`}
+                      className="link-chamber"
+                    >
+                      Explore Service <ArrowRight size={14} />
+                    </Link>
                     <button
                       type="button"
                       className="link-chamber"
                       onClick={() => setActiveService(service)}
+                      style={{ opacity: 0.8 }}
                     >
-                      View Practice Scope <ArrowRight size={14} />
+                      Quick Overview
                     </button>
                   </div>
                 </article>

@@ -1,24 +1,134 @@
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 import { FAQS } from '../data/faqs';
+import { getClassByNumber } from '../data/trademarkClasses';
+import { getBlogBySlug } from '../data/blogs';
+import { initAnalytics, trackPageView } from '../utils/analytics';
 
 const SITE_URL = 'https://www.tmkanoon.com';
 const DEFAULT_IMAGE = `${SITE_URL}/images/hero-home.jpg`;
 
 const ROUTE_META = {
   '/': {
-    title: 'TM Kanoon — Trademark Registration & Protection in India',
+    title: 'Trademark Registration Online in India | TM Kanoon',
     description:
-      'TM Kanoon provides trademark search, registration, objection reply, opposition, hearing, and renewal services for startups, MSMEs, and businesses across India.',
+      'Protect your brand with TM Kanoon. Get professional trademark registration, search, renewal, objection reply, and intellectual property assistance across India.',
     image: `${SITE_URL}/images/hero-home.jpg`,
     breadcrumbName: 'Home',
   },
   '/services': {
-    title: 'Trademark Services & Pricing | TM Kanoon',
+    title: 'Trademark Services & Practice Areas | TM Kanoon',
     description:
       'Explore TM Kanoon trademark services in India: comprehensive clearance search, TM-A filing, examination objection reply, opposition, hearings, and 10-year renewals.',
     image: `${SITE_URL}/images/hero-services.jpg`,
     breadcrumbName: 'Services',
+  },
+  '/trademark-registration': {
+    title: 'Online Trademark Registration in India | TM Kanoon',
+    description:
+      'Register your brand name and logo in India. Explore trademark registration fees, required documents, Nice classes, and Form TM-A application assistance.',
+    image: `${SITE_URL}/images/hero-services.jpg`,
+    breadcrumbName: 'Trademark Registration',
+    serviceName: 'Trademark Registration',
+  },
+  '/trademark-search': {
+    title: 'Trademark Search India – Check Brand Name Availability | TM Kanoon',
+    description:
+      'Check trademark availability before registering your brand. Attorney-led phonetic, wordmark, and Vienna device search across Indian Trade Marks Registry records.',
+    image: `${SITE_URL}/images/hero-services.jpg`,
+    breadcrumbName: 'Trademark Search',
+    serviceName: 'Trademark Search',
+  },
+  '/trademark-objection': {
+    title: 'Trademark Objection Reply & Hearing Services | TM Kanoon',
+    description:
+      'Received a trademark examination report under Section 9 or 11? Get legal assistance preparing an examination reply within 30 days and Registry hearing representation.',
+    image: `${SITE_URL}/images/hero-services.jpg`,
+    breadcrumbName: 'Trademark Objection',
+    serviceName: 'Trademark Objection & Hearing',
+  },
+  '/trademark-renewal': {
+    title: 'Trademark Renewal Online in India (Form TM-R) | TM Kanoon',
+    description:
+      'Keep your registered trademark active for another 10 years. Get assistance with Form TM-R renewal, grace-period filings, and restoration in India.',
+    image: `${SITE_URL}/images/hero-services.jpg`,
+    breadcrumbName: 'Trademark Renewal',
+    serviceName: 'Trademark Renewal',
+  },
+  '/trademark-assignment': {
+    title: 'Trademark Assignment & Licensing Services | TM Kanoon',
+    description:
+      'Transfer or license your trademark legally in India with custom Assignment Deeds, Franchise Agreements, and Form TM-P recordal before the Registry.',
+    image: `${SITE_URL}/images/hero-services.jpg`,
+    breadcrumbName: 'Assignment & Licensing',
+    serviceName: 'Trademark Assignment & Licensing',
+  },
+  '/brand-protection': {
+    title: 'Brand Protection, Opposition & Enforcement | TM Kanoon',
+    description:
+      'Protect your brand from copycats with Trademark Journal watch, Notice of Opposition (Form TM-O), Cease & Desist notices, and infringement support.',
+    image: `${SITE_URL}/images/hero-services.jpg`,
+    breadcrumbName: 'Brand Protection',
+    serviceName: 'Brand Protection & Opposition',
+  },
+  '/trademark-opposition': {
+    title: 'Trademark Opposition & Counter-Statement (Form TM-O) | TM Kanoon',
+    description:
+      'File Notice of Opposition within the 4-month journal window or defend your trademark application with Counter-Statements and evidence.',
+    image: `${SITE_URL}/images/hero-services.jpg`,
+    breadcrumbName: 'Trademark Opposition',
+    serviceName: 'Trademark Opposition',
+  },
+  '/trademark-status': {
+    title: 'Trademark Application Status & Registry Monitoring | TM Kanoon',
+    description:
+      'Understand IP India trademark application stages from Formalities Check and Examination to Journal Publication and Registration.',
+    image: `${SITE_URL}/images/hero-process.jpg`,
+    breadcrumbName: 'Trademark Status',
+  },
+  '/trademark-registration-fees': {
+    title: 'Trademark Registration Fees in India (2026 Guide) | TM Kanoon',
+    description:
+      'Official IP India e-filing fees: ₹4,500 for Individuals, Startups & MSMEs and ₹9,000 for Companies per class, plus professional filing support.',
+    image: `${SITE_URL}/images/hero-pricing.jpg`,
+    breadcrumbName: 'Trademark Fees',
+  },
+  '/logo-registration': {
+    title: 'Logo & Device Mark Registration Online in India | TM Kanoon',
+    description:
+      'Register your business logo and visual emblem under Vienna Classification and Nice Classes before the Indian Trade Marks Registry.',
+    image: `${SITE_URL}/images/hero-services.jpg`,
+    breadcrumbName: 'Logo Registration',
+    serviceName: 'Logo & Device Mark Registration',
+  },
+  '/brand-registration': {
+    title: 'Brand Name Registration Online in India | TM Kanoon',
+    description:
+      'Protect your brand name and wordmark across India with clearance search, Nice class mapping, and Form TM-A filing.',
+    image: `${SITE_URL}/images/hero-services.jpg`,
+    breadcrumbName: 'Brand Registration',
+    serviceName: 'Brand Name Registration',
+  },
+  '/trademark-classes': {
+    title: '45 Trademark Classes in India (Nice Classification Guide) | TM Kanoon',
+    description:
+      'Browse and search all 45 Nice Classification trademark classes in India—Goods (Classes 1–34) and Services (Classes 35–45)—with examples and exclusions.',
+    image: `${SITE_URL}/images/hero-services.jpg`,
+    breadcrumbName: 'Trademark Classes',
+  },
+  '/tools': {
+    title: 'Free Trademark Fee Calculator, Class Finder & Renewal Tool | TM Kanoon',
+    description:
+      'Estimate official IP India trademark fees, find the right Nice class among all 45 classes, and calculate 10-year renewal dates.',
+    image: `${SITE_URL}/images/hero-process.jpg`,
+    breadcrumbName: 'Trademark Tools',
+  },
+  '/blog': {
+    title: 'Trademark & IP Law Guides & Blog | TM Kanoon',
+    description:
+      'Read step-by-step guides on trademark registration, fees, documents, ™ vs ® symbols, examination objections, and brand protection in India.',
+    image: `${SITE_URL}/images/hero-about.jpg`,
+    breadcrumbName: 'Blog',
   },
   '/about': {
     title: 'About TM Kanoon | Trademark & Brand Protection Practice',
@@ -95,20 +205,109 @@ function upsertLink(rel, href) {
   el.setAttribute('href', href);
 }
 
-function buildRouteJsonLd(pathname, meta, canonicalUrl) {
+function resolveRouteSeo(pathname) {
+  const normalizedPath = pathname === '/' ? '/' : pathname.replace(/\/+$/, '');
+
+  if (ROUTE_META[normalizedPath]) {
+    return { ...ROUTE_META[normalizedPath], normalizedPath, is404: false };
+  }
+
+  // Dynamic /services/:slug
+  if (normalizedPath.startsWith('/services/')) {
+    const slug = normalizedPath.replace('/services/', '');
+    const aliasPath = `/${slug}`;
+    if (ROUTE_META[aliasPath]) {
+      return { ...ROUTE_META[aliasPath], normalizedPath, is404: false };
+    }
+    return { ...ROUTE_META['/services'], normalizedPath, is404: false };
+  }
+
+  // Dynamic /trademark-class/:num
+  if (normalizedPath.startsWith('/trademark-class/')) {
+    const num = normalizedPath.replace('/trademark-class/', '');
+    const cls = getClassByNumber(num);
+    if (cls) {
+      return {
+        title: `Trademark Class ${cls.number}: ${cls.title} | TM Kanoon`,
+        description: `Trademark Class ${cls.number} (${cls.type}) covers ${cls.examples.slice(0, 3).join(', ')}. Explore official Nice Classification details, exclusions, and filing guidance.`,
+        image: DEFAULT_IMAGE,
+        breadcrumbName: `Class ${cls.number}`,
+        parentCrumb: { name: 'Trademark Classes', url: `${SITE_URL}/trademark-classes` },
+        normalizedPath,
+        is404: false,
+      };
+    }
+  }
+
+  // Dynamic /blog/:slug
+  if (normalizedPath.startsWith('/blog/')) {
+    const slug = normalizedPath.replace('/blog/', '');
+    const post = getBlogBySlug(slug);
+    if (post) {
+      return {
+        title: `${post.title} | TM Kanoon`,
+        description: post.excerpt,
+        image: DEFAULT_IMAGE,
+        breadcrumbName: post.title,
+        parentCrumb: { name: 'Blog', url: `${SITE_URL}/blog` },
+        blogPost: post,
+        normalizedPath,
+        is404: false,
+      };
+    }
+  }
+
+  return {
+    title: 'Page Not Found (404) | TM Kanoon',
+    description: 'The requested page could not be found on TM Kanoon.',
+    image: DEFAULT_IMAGE,
+    normalizedPath,
+    is404: true,
+  };
+}
+
+function buildRouteJsonLd(seo, canonicalUrl) {
+  if (seo.is404) return null;
   const graph = [];
 
-  if (pathname !== '/') {
+  if (seo.normalizedPath !== '/') {
+    const items = [{ '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` }];
+    if (seo.parentCrumb) {
+      items.push({ '@type': 'ListItem', position: 2, name: seo.parentCrumb.name, item: seo.parentCrumb.url });
+      items.push({ '@type': 'ListItem', position: 3, name: seo.breadcrumbName, item: canonicalUrl });
+    } else {
+      items.push({ '@type': 'ListItem', position: 2, name: seo.breadcrumbName, item: canonicalUrl });
+    }
+    graph.push({ '@type': 'BreadcrumbList', itemListElement: items });
+  }
+
+  if (seo.serviceName) {
     graph.push({
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
-        { '@type': 'ListItem', position: 2, name: meta.breadcrumbName, item: canonicalUrl },
-      ],
+      '@type': 'Service',
+      name: seo.serviceName,
+      serviceType: 'Trademark Legal Service',
+      provider: { '@id': `${SITE_URL}/#organization` },
+      areaServed: { '@type': 'Country', name: 'India' },
+      url: canonicalUrl,
+      description: seo.description,
     });
   }
 
-  if (pathname === '/faq') {
+  if (seo.blogPost) {
+    graph.push({
+      '@type': 'Article',
+      headline: seo.blogPost.title,
+      description: seo.blogPost.excerpt,
+      datePublished: seo.blogPost.publishedAt,
+      dateModified: seo.blogPost.updatedAt,
+      author: { '@type': 'Organization', name: seo.blogPost.author },
+      publisher: { '@id': `${SITE_URL}/#organization` },
+      mainEntityOfPage: canonicalUrl,
+      image: seo.image,
+    });
+  }
+
+  if (seo.normalizedPath === '/faq') {
     graph.push({
       '@type': 'FAQPage',
       mainEntity: FAQS.map((item) => ({
@@ -122,10 +321,10 @@ function buildRouteJsonLd(pathname, meta, canonicalUrl) {
     });
   }
 
-  if (pathname === '/contact') {
+  if (seo.normalizedPath === '/contact') {
     graph.push({
       '@type': 'ContactPage',
-      name: meta.title,
+      name: seo.title,
       url: canonicalUrl,
       mainEntity: { '@id': `${SITE_URL}/#organization` },
     });
@@ -138,28 +337,38 @@ export default function SeoManager() {
   const { pathname } = useLocation();
 
   useEffect(() => {
-    const normalizedPath = pathname === '/' ? '/' : pathname.replace(/\/+$/, '');
-    const meta = ROUTE_META[normalizedPath] || ROUTE_META['/'];
-    const canonicalUrl = normalizedPath === '/' ? `${SITE_URL}/` : `${SITE_URL}${normalizedPath}`;
+    initAnalytics();
+  }, []);
 
-    document.title = meta.title;
+  useEffect(() => {
+    const seo = resolveRouteSeo(pathname);
+    const canonicalUrl = seo.normalizedPath === '/' ? `${SITE_URL}/` : `${SITE_URL}${seo.normalizedPath}`;
+
+    document.title = seo.title;
     upsertLink('canonical', canonicalUrl);
 
-    upsertMeta('meta[name="description"]', { name: 'description', content: meta.description });
-    upsertMeta('meta[property="og:title"]', { property: 'og:title', content: meta.title });
-    upsertMeta('meta[property="og:description"]', { property: 'og:description', content: meta.description });
+    upsertMeta('meta[name="robots"]', {
+      name: 'robots',
+      content: seo.is404
+        ? 'noindex, nofollow'
+        : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1',
+    });
+    upsertMeta('meta[name="description"]', { name: 'description', content: seo.description });
+    upsertMeta('meta[property="og:type"]', { property: 'og:type', content: seo.blogPost ? 'article' : 'website' });
+    upsertMeta('meta[property="og:title"]', { property: 'og:title', content: seo.title });
+    upsertMeta('meta[property="og:description"]', { property: 'og:description', content: seo.description });
     upsertMeta('meta[property="og:url"]', { property: 'og:url', content: canonicalUrl });
-    upsertMeta('meta[property="og:image"]', { property: 'og:image', content: meta.image });
-    upsertMeta('meta[name="twitter:title"]', { name: 'twitter:title', content: meta.title });
-    upsertMeta('meta[name="twitter:description"]', { name: 'twitter:description', content: meta.description });
-    upsertMeta('meta[name="twitter:image"]', { name: 'twitter:image', content: meta.image });
+    upsertMeta('meta[property="og:image"]', { property: 'og:image', content: seo.image });
+    upsertMeta('meta[name="twitter:title"]', { name: 'twitter:title', content: seo.title });
+    upsertMeta('meta[name="twitter:description"]', { name: 'twitter:description', content: seo.description });
+    upsertMeta('meta[name="twitter:image"]', { name: 'twitter:image', content: seo.image });
 
     const existingScript = document.head.querySelector('script[data-seo-route="true"]');
     if (existingScript) {
       existingScript.remove();
     }
 
-    const routeJsonLd = buildRouteJsonLd(normalizedPath, meta, canonicalUrl);
+    const routeJsonLd = buildRouteJsonLd(seo, canonicalUrl);
     if (routeJsonLd) {
       const script = document.createElement('script');
       script.type = 'application/ld+json';
@@ -167,6 +376,8 @@ export default function SeoManager() {
       script.textContent = JSON.stringify(routeJsonLd);
       document.head.appendChild(script);
     }
+
+    trackPageView(seo.normalizedPath, seo.title);
   }, [pathname]);
 
   return null;

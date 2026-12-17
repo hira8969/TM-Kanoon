@@ -6,6 +6,10 @@ import BrandLogo from './BrandLogo';
 const QUICK_LINKS = [
   { to: '/', label: 'Home' },
   { to: '/services', label: 'Services' },
+  { to: '/trademark-registration', label: 'Trademark Registration' },
+  { to: '/trademark-classes', label: '45 Trademark Classes' },
+  { to: '/tools', label: 'Fee & Class Tools' },
+  { to: '/blog', label: 'Guides & Blog' },
   { to: '/about', label: 'About Us' },
   { to: '/process', label: 'Process' },
   { to: '/faq', label: 'FAQs' },
