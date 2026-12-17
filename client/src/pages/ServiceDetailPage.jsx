@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { ArrowLeft, ArrowRight, CheckCircle2, Clock, FileText, Phone, Scale } from 'lucide-react';
+import { ArrowRight, CheckCircle2, Clock, FileText, Phone, Scale } from 'lucide-react';
 import { DEFAULT_SERVICES } from '../data/catalog';
 import { FAQS } from '../data/faqs';
 import { trackEvent } from '../utils/analytics';
@@ -196,12 +196,6 @@ export default function ServiceDetailPage({ routeSlug }) {
                 </div>
               ))}
             </div>
-          </div>
-
-          <div style={{ marginTop: 36 }}>
-            <Link to="/services" style={{ display: 'inline-flex', alignItems: 'center', gap: 8, color: 'var(--navy-900)', fontWeight: 500 }}>
-              <ArrowLeft size={16} /> Back to All Practice Areas
-            </Link>
           </div>
         </div>
       </section>
