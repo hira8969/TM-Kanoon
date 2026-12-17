@@ -1344,10 +1344,10 @@ button {
   }
 
   .site-header .brand-logo {
-    width: min(285px, 100%) !important;
-    height: 46px !important;
-    object-fit: contain !important;
-    object-position: left center !important;
+    width: min(280px, 100%) !important;
+    height: 44px !important;
+    object-fit: cover !important;
+    object-position: center !important;
     transform: none;
   }
 
