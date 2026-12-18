@@ -14,7 +14,7 @@ export default function TermsPage() {
         <p>
           By accessing or using the website operated by{' '}
           <strong>TM Kanoon</strong>, which operates under{' '}
-          <strong>TSMTS Solutions Private Limited</strong> (&ldquo;TM
+          <strong>TSMTX Solutions Private Limited</strong> (&ldquo;TM
           Kanoon&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;), you agree to be bound by these
           Terms &amp; Conditions and all applicable laws of India. If you do not agree with
           any part of these terms, please refrain from using this website.

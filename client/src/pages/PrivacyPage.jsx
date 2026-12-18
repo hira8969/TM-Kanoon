@@ -64,7 +64,7 @@ export default function PrivacyPage() {
         <h2>5. Grievance Officer &amp; Contact</h2>
         <p>
           For privacy requests, corrections, or data inquiries, please contact{' '}
-          <strong>the Grievance Officer, TSMTS Solutions Private Limited</strong> at{' '}
+          <strong>the Grievance Officer, TSMTX Solutions Private Limited</strong> at{' '}
           <a href="mailto:support@tmkanoon.com" style={{ fontWeight: 600, color: 'var(--navy-900)' }}>
             support@tmkanoon.com
           </a>{' '}
