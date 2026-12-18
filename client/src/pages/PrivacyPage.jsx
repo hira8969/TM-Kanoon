@@ -55,8 +55,8 @@ export default function PrivacyPage() {
         <p>
           TM Kanoon implements reasonable administrative and technical safeguards to protect
           client records. Records are retained for{' '}
-          <strong>[Placeholder: Approved Data Retention Period]</strong> or as required under
-          applicable Indian law.
+          <strong>the duration of the active engagement and statutory compliance period</strong>{' '}
+          or as required under applicable Indian law.
         </p>
       </div>
 
@@ -64,7 +64,7 @@ export default function PrivacyPage() {
         <h2>5. Grievance Officer &amp; Contact</h2>
         <p>
           For privacy requests, corrections, or data inquiries, please contact{' '}
-          <strong>[Placeholder: Designated Grievance Officer Name]</strong> at{' '}
+          <strong>the Grievance Officer, TSMTS Solutions Private Limited</strong> at{' '}
           <a href="mailto:support@tmkanoon.com" style={{ fontWeight: 600, color: 'var(--navy-900)' }}>
             support@tmkanoon.com
           </a>{' '}

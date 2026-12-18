@@ -14,7 +14,7 @@ export default function TermsPage() {
         <p>
           By accessing or using the website operated by{' '}
           <strong>TM Kanoon</strong>, which operates under{' '}
-          <strong>TSMTX Solution Private Limited</strong> (&ldquo;TM
+          <strong>TSMTS Solutions Private Limited</strong> (&ldquo;TM
           Kanoon&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;), you agree to be bound by these
           Terms &amp; Conditions and all applicable laws of India. If you do not agree with
           any part of these terms, please refrain from using this website.
@@ -56,7 +56,7 @@ export default function TermsPage() {
         <p>
           Professional service charges and official Trade Marks Registry government fees are
           communicated separately prior to engagement under{' '}
-          <strong>[Placeholder: Approved Fee Schedule / Engagement Terms]</strong>. Statutory
+          <strong>the confirmed engagement quotation and fee schedule</strong>. Statutory
           government fees are non-refundable once remitted to the Registry.
         </p>
       </div>
@@ -75,9 +75,9 @@ export default function TermsPage() {
         <p>
           To the fullest extent permitted by law, TM Kanoon&rsquo;s total liability for any claim
           relating to services rendered shall be limited to{' '}
-          <strong>[Placeholder: Approved Liability Cap Terms]</strong>. These Terms are
+          <strong>the professional service fees actually paid for the specific matter</strong>. These Terms are
           governed by the laws of India, with exclusive jurisdiction vested in the courts at{' '}
-          <strong>[Placeholder: Bhubaneswar, Odisha — Confirm Jurisdiction]</strong>.
+          <strong>Bhubaneswar, Odisha</strong>.
         </p>
       </div>
     </LegalPageLayout>
