@@ -21,7 +21,7 @@ export default function LegalPageLayout({ eyebrow, title, subtitle, lastUpdated,
           <article className="legal-document-wrap">
             <div className="legal-doc-meta">
               <span>
-                <strong>Entity:</strong> TM Kanoon
+                <strong>Entity:</strong> TM Kanoon (TSMTX Solutions Private Limited)
               </span>
               <span>
                 <strong>Effective Date:</strong> {lastUpdated}
