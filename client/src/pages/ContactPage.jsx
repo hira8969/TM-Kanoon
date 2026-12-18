@@ -6,14 +6,14 @@ export default function ContactPage() {
     <div>
       {/* Arranged Editorial Masthead */}
       <section className="page-mast" style={{ padding: '44px 0 40px' }}>
-        <div className="container" style={{ maxWidth: 760, textAlign: 'center' }}>
+        <div className="container" style={{ textAlign: 'center' }}>
           <div className="page-mast-kicker" style={{ marginBottom: 8 }}>
             Bhubaneswar Chambers
           </div>
           <h1 className="page-mast-title" style={{ marginBottom: 14 }}>
             Contact Our Office
           </h1>
-          <p className="page-mast-lead" style={{ margin: '0 auto', maxWidth: 600 }}>
+          <p className="page-mast-lead" style={{ margin: '0 auto', maxWidth: 760 }}>
             Have a question regarding trademark filing, objections, or renewals? Reach our
             chambers directly by telephone, email, or visit during working hours.
           </p>
