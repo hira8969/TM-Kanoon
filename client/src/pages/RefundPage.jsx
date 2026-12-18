@@ -52,8 +52,7 @@ export default function RefundPage() {
         <h2>4. Processing Timelines</h2>
         <p>
           Approved refunds will be credited back to the original payment method within{' '}
-          <strong>[Placeholder: X–Y Business Days]</strong> after written confirmation from our
-          billing team.
+          <strong>14 business days</strong> after written confirmation from our billing team.
         </p>
       </div>
 

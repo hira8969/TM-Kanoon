@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import LegalPageLayout from '../components/LegalPageLayout';
 
 export default function DisclaimerPage() {
@@ -24,8 +25,14 @@ export default function DisclaimerPage() {
         <p>
           Viewing this website, reading service descriptions, or contacting TM Kanoon by phone
           or email does not establish an attorney-client relationship until a formal
-          engagement and authorization (such as Form TM-48) is executed in accordance with{' '}
-          <strong>[Placeholder: Approved Engagement Terms]</strong>.
+          engagement and authorization (such as Form TM-48) is executed in accordance with our{' '}
+          <Link
+            to="/terms-and-conditions"
+            style={{ fontWeight: 600, color: 'var(--navy-900)', textDecoration: 'underline' }}
+          >
+            Terms &amp; Conditions
+          </Link>
+          .
         </p>
       </div>
 
