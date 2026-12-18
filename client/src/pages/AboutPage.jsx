@@ -81,9 +81,10 @@ export default function AboutPage() {
             <p className="page-mast-kicker">Our practice</p>
             <h2>Focused on trademark and brand protection</h2>
             <p>
-              TM Kanoon assists with trademark registration, clearance searches,
-              objection responses, hearings, renewals, assignments, licensing, and
-              enforcement matters before the Trade Marks Registry.
+              TM Kanoon, operating under TSMTX Solution Private Limited, assists with
+              trademark registration, clearance searches, objection responses, hearings,
+              renewals, assignments, licensing, and enforcement matters before the Trade Marks
+              Registry.
             </p>
             <div className="about-practice-tags" aria-label="Trademark practice areas">
               {EXPERTISE_AREAS.map((area) => (

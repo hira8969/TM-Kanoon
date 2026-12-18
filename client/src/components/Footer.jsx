@@ -106,7 +106,10 @@ export default function Footer() {
         </div>
 
         <div className="footer-bottom">
-          <span>&copy; 2024 TM Kanoon. All rights reserved.</span>
+          <span>
+            &copy; 2024 TM Kanoon. All rights reserved. &bull; Operates under TSMTX Solution
+            Private Limited.
+          </span>
           <span>Trademark Registration &amp; Brand Protection</span>
         </div>
       </div>
